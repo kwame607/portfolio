@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kwame Emmanuel Adom - Professional CV</title>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      background: #f8fafc;
+      color: #2c3e50;
+      line-height: 1.6;
+      font-family: 'Roboto', sans-serif;
+    }
+
+    .container {
+      display: flex;
+      max-width: 1200px;
+      margin: 30px auto;
+      background: #ffffff;
+      box-shadow: 0 5px 25px rgba(0, 0, 0, 0.08);
+      border-radius: 8px;
+      overflow: hidden;
+    }
+
+    .sidebar {
+      width: 35%;
+      background: #003049;
+      color: #f8f9fa;
+      padding: 40px 30px;
+    }
+
+    .sidebar h2 {
+      font-family: 'Montserrat', sans-serif;
+      font-size: 28px;
+      font-weight: 700;
+      color: #ffffff;
+      margin-bottom: 10px;
+      line-height: 1.2;
+    }
+
+    .subtitle {
+      font-size: 16px;
+      margin-bottom: 30px;
+      color: #e0e0e0;
+      font-weight: 300;
+    }
+
+    .sidebar h3 {
+      margin-top: 30px;
+      font-family: 'Montserrat', sans-serif;
+      font-size: 18px;
+      font-weight: 600;
+      color: #ffa500;
+      border-bottom: 2px solid rgba(255, 165, 0, 0.3);
+      padding-bottom: 8px;
+      margin-bottom: 15px;
+    }
+
+    .sidebar ul {
+      list-style: none;
+      margin-top: 10px;
+      padding-left: 0;
+    }
+
+    .sidebar ul li,
+    .sidebar p {
+      margin-bottom: 12px;
+      font-size: 15px;
+      line-height: 1.5;
+    }
+
+    .sidebar strong {
+      font-weight: 500;
+      color: #ffffff;
+    }
+
+    a {
+      color: #ffa500;
+      text-decoration: none;
+      transition: color 0.2s;
+    }
+
+    a:hover {
+      color: #ffc04d;
+      text-decoration: underline;
+    }
+
+    .content {
+      width: 65%;
+      padding: 40px;
+    }
+
+    .content h3 {
+      font-family: 'Montserrat', sans-serif;
+      font-size: 20px;
+      font-weight: 600;
+      color: #003049;
+      margin-bottom: 20px;
+      border-bottom: 1px solid #e0e0e0;
+      padding-bottom: 8px;
+    }
+
+    .job, .project {
+      margin-bottom: 28px;
+    }
+
+    .job h4, .project h4 {
+      display: flex;
+      justify-content: space-between;
+      font-size: 17px;
+      color: #003049;
+      font-weight: 500;
+      margin-bottom: 8px;
+    }
+
+    .job p, .project p {
+      color: #555;
+      font-size: 15px;
+      line-height: 1.6;
+    }
+
+    .skills-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 15px;
+    }
+
+    .skill-bar {
+      margin-bottom: 15px;
+    }
+
+    .skill-bar .label {
+      font-weight: 500;
+      display: block;
+      margin-bottom: 6px;
+      color: #003049;
+      font-size: 15px;
+    }
+
+    .skill-bar .bar {
+      height: 8px;
+      background: #e9ecef;
+      border-radius: 4px;
+      overflow: hidden;
+    }
+
+    .skill-bar .fill {
+      height: 100%;
+      background: #ffa500;
+      border-radius: 4px;
+    }
+
+    .languages ul,
+    .interest-tags {
+      list-style: none;
+      padding: 0;
+      margin-top: 10px;
+    }
+
+    .languages ul li {
+      margin-bottom: 10px;
+      font-size: 15px;
+    }
+
+    .interest-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .interest-tags li {
+      background: #f1f1f1;
+      color: #333;
+      padding: 6px 14px;
+      border-radius: 20px;
+      font-size: 14px;
+    }
+
+    .professional-development {
+      background: #f8f9fa;
+      padding: 20px;
+      border-radius: 6px;
+      margin: 25px 0;
+    }
+
+    .professional-development h4 {
+      font-family: 'Montserrat', sans-serif;
+      color: #003049;
+      margin-bottom: 12px;
+      font-size: 17px;
+    }
+
+    .professional-development ul {
+      list-style-type: disc;
+      padding-left: 20px;
+      margin-bottom: 15px;
+    }
+
+    .professional-development li {
+      margin-bottom: 8px;
+      color: #555;
+      font-size: 15px;
+    }
+
+    .download-cv {
+      margin-top: 30px;
+      text-align: right;
+    }
+
+    .download-cv a {
+      background: #003049;
+      color: #fff;
+      padding: 10px 20px;
+      text-decoration: none;
+      border-radius: 5px;
+      font-weight: 500;
+      font-size: 15px;
+      transition: background 0.3s;
+      display: inline-block;
+    }
+
+    .download-cv a:hover {
+      background: #004266;
+    }
+
+    .date {
+      color: #666;
+      font-size: 14px;
+    }
+
+    @media (max-width: 768px) {
+      .container {
+        flex-direction: column;
+        margin: 15px;
+      }
+      
+      .sidebar, .content {
+        width: 100%;
+      }
+      
+      .skills-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <aside class="sidebar">
+      <h2>Kwame Emmanuel Adom</h2>
+      <p class="subtitle">Computer Science Student | Web Developer</p>
+
+      <div class="contact">
+        <h3>Contact</h3>
+        <ul>
+          <li>📞 +233 53 275 9082</li>
+          <li>✉️ kwame.adom@stu.ucc.edu.gh</li>
+          <li>📍 Kumasi, Ghana</li>
+          <li>🔗 GitHub: <a href="https://kwame607.github.io" target="_blank" rel="noopener">kwame607.github.io</a></li>
+        </ul>
+      </div>
+
+      <div class="education">
+        <h3>Education</h3>
+        <p><strong>University of Cape Coast</strong><br>BSc Computer Science (L400)<br><span class="date">Expected Graduation: 2025</span></p>
+        <p><strong>Osei Tutu High School</strong><br><span class="date">2016 - 2019</span></p>
+        <p><strong>Rapha International School</strong><br><span class="date">2006 - 2016</span></p>
+      </div>
+
+      <div class="languages">
+        <h3>Languages</h3>
+        <ul>
+          <li>English – Fluent</li>
+          <li>German (Deutsch) – Basic</li>
+        </ul>
+      </div>
+    </aside>
+
+    <main class="content">
+      <section class="summary">
+        <h3>Professional Summary</h3>
+        <p>Motivated Computer Science student with demonstrated skills in web development and software engineering. Proficient in Python, JavaScript, and modern web technologies with experience building responsive websites and applications. Strong problem-solving abilities combined with a commitment to continuous learning and professional growth. Seeking opportunities to apply technical skills in real-world development environments.</p>
+      </section>
+
+      <section class="experience">
+        <h3>Experience</h3>
+        <div class="job">
+          <h4><strong>Chief Bottler – Oyerepa Mineral Water</strong> <span class="date">Apr 2025 – May 2025</span></h4>
+          <p>Managed bottling line operations ensuring quality control and production efficiency. Demonstrated strong teamwork and leadership in a fast-paced manufacturing environment while maintaining strict safety and hygiene standards.</p>
+        </div>
+      </section>
+
+      <section class="skills">
+        <h3>Technical Skills</h3>
+        <div class="skills-grid">
+          <div class="skill-bar">
+            <span class="label">HTML</span>
+            <div class="bar"><div class="fill" style="width: 90%"></div></div>
+          </div>
+          <div class="skill-bar">
+            <span class="label">CSS</span>
+            <div class="bar"><div class="fill" style="width: 75%"></div></div>
+          </div>
+          <div class="skill-bar">
+            <span class="label">JavaScript</span>
+            <div class="bar"><div class="fill" style="width: 75%"></div></div>
+          </div>
+          <div class="skill-bar">
+            <span class="label">Python</span>
+            <div class="bar"><div class="fill" style="width: 90%"></div></div>
+          </div>
+          <div class="skill-bar">
+            <span class="label">C++</span>
+            <div class="bar"><div class="fill" style="width: 70%"></div></div>
+          </div>
+          <div class="skill-bar">
+            <span class="label">Django</span>
+            <div class="bar"><div class="fill" style="width: 60%"></div></div>
+          </div>
+          <div class="skill-bar">
+            <span class="label">Linux CLI</span>
+            <div class="bar"><div class="fill" style="width: 65%"></div></div>
+          </div>
+          <div class="skill-bar">
+            <span class="label">Git & GitHub</span>
+            <div class="bar"><div class="fill" style="width: 80%"></div></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="projects">
+        <h3>Projects</h3>
+        <div class="project">
+          <h4><strong>Student Management System</strong> <span class="date">Python + SQLite</span></h4>
+          <p>Developed a console-based application with CRUD functionality for managing student records, demonstrating strong understanding of database integration and modular Python programming.</p>
+        </div>
+        <div class="project">
+          <h4><strong>Personal Portfolio Website</strong> <span class="date">HTML/CSS/JS</span></h4>
+          <p>Built a responsive personal website using semantic HTML5, CSS3 (Flexbox/Grid), and vanilla JavaScript to showcase professional skills and projects.</p>
+        </div>
+        <div class="project">
+          <h4><strong>Wisewave Enterprise Website</strong> <span><a href="https://kwame607.github.io/wiseewave/" target="_blank" rel="noopener">View Project</a></span></h4>
+          <p>Designed and developed a responsive business website featuring service information, company mission, and contact functionality. Implemented with modern frontend technologies and hosted on GitHub Pages.</p>
+        </div>
+      </section>
+
+      <section class="interests">
+        <h3>Interests</h3>
+        <ul class="interest-tags">
+          <li>Web Development</li>
+          <li>Open Source</li>
+          <li>UI/UX Design</li>
+          <li>Technology Trends</li>
+          <li>Community Volunteering</li>
+        </ul>
+      </section>
+
+      <section class="professional-development">
+        <h4>Professional Development</h4>
+        <ul>
+          <li>Actively expanding knowledge through online courses and technical documentation</li>
+          <li>Participating in coding challenges and hackathons to sharpen skills</li>
+          <li>Contributing to open source projects to gain collaborative development experience</li>
+        </ul>
+      </section>
+
+      <div class="download-cv">
+        <a href="#" onclick="window.print()">Download CV as PDF</a>
+      </div>
+    </main>
+  </div>
+</body>
+</html>
